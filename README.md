@@ -1,10 +1,10 @@
 # Hi, I'm Reem 👋
 
-**Applications Administrator · Enterprise IT · Automation**
+**Applications · Enterprise IT · Automation**
 
 I build, support, and document enterprise applications — from deployments and access management to troubleshooting and workflow automation.
 
-**Currently working with:** Alteryx Server · ServiceNow · Active Directory · Microsoft Entra ID · AWS · SQL · Windows Server
+**Currently working with:** Alteryx Server · ServiceNow · Scribe · Microsoft Entra ID · AWS · SQL
 
 **GitHub:**
 
@@ -14,4 +14,4 @@ I build, support, and document enterprise applications — from deployments and 
 
 **Now learning:** PowerShell, Python, SQL, Microsoft Azure, AWS
 
-Last updated: Aug 2026
+Last updated: Dec 2026
